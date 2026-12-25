@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1a10b060-6495-4e4d-ba58-5d4b81ee5d04">
+  <name>Contacts</name>
+  <synonym>
+    <key>ru</key>
+    <value>Контакты</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="91b50d4e-9e8b-4c01-b8b9-019bb7ec34dc"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="8bcd2ae2-0493-4a52-80f9-a62913be61a2"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="7db2518d-4fe3-4e6b-a5e4-e04bee6cb36a"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="9f58892d-9ddc-40b2-b683-ce814aed4676"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="ab36a023-3266-4e0f-95ad-b0b5566f68fa"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="52233994-72aa-4797-9a49-467495976418"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="39bf1520-10b8-41cd-aad0-773773ffba7c"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.Интерфейс_ПК</defaultRoles>
+  <defaultRoles>Role.Интерфейс_МУ</defaultRoles>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Russian</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="10f88f4b-0635-4875-87df-06d74abc9453">
+    <name>Russian</name>
+    <synonym>
+      <key>ru</key>
+      <value>Russian</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <roles>Role.Интерфейс_ПК</roles>
+  <roles>Role.Интерфейс_МУ</roles>
+  <commonModules>CommonModule.СерилизацияКлючейКонтактов</commonModules>
+  <catalogs>Catalog.МоиДрузья</catalogs>
+</mdclass:Configuration>

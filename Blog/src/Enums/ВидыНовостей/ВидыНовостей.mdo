@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c69973b0-81ad-4306-b6ee-75b284f0dcda">
+  <producedTypes>
+    <refType typeId="6307f048-8fc1-4fd3-a23b-bc4a6f10dfe0" valueTypeId="5fac4a17-1219-44ba-ac5d-3d1cce17d0b2"/>
+    <listType typeId="bb7a635f-b22d-40a4-8c32-3e9c6b1c1354" valueTypeId="015b9c9a-c5bd-4180-ac8c-d23608b2b330"/>
+    <managerType typeId="0485ebca-9b88-42a0-8ff7-5bc6c7bc24e1" valueTypeId="2550e06a-32b8-496c-9183-8e899fbca775"/>
+  </producedTypes>
+  <name>ВидыНовостей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды новостей</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="f6b6df7c-b1a1-4937-a6db-5c4a11cf48c0">
+    <name>Объявление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объявление</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="df9e6280-a2e7-4d00-8d01-0ab00a04c2a1">
+    <name>Статья</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a8a56f59-c999-4e45-8553-4f660ec3d038">
+    <name>Погода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Погода</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

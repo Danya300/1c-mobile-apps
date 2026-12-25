@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f2885a8e-6591-43a5-9f9e-e0a8f33857a6">
+  <producedTypes>
+    <managerType typeId="a3c349e4-8b80-4615-91a7-4b9119309857" valueTypeId="adb37764-ced0-4a0d-96a4-5e7f8f580c98"/>
+    <valueManagerType typeId="49370a13-1c07-4d1f-9ab2-e74d99a041e0" valueTypeId="10513096-a893-4895-84d3-6635a4878c0c"/>
+    <valueKeyType typeId="f2323087-0827-409f-8b4b-dcab1598e706" valueTypeId="d353d925-075f-4738-a7fa-d1efb6f02543"/>
+  </producedTypes>
+  <name>КаталогКартинокРецептов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Каталог картинок рецептов</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

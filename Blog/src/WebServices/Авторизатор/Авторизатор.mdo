@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WebService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3d6b5c35-d4df-45e5-983e-bef2c0e15a38">
+  <name>Авторизатор</name>
+  <synonym>
+    <key>ru</key>
+    <value>Авторизатор</value>
+  </synonym>
+  <namespace>http://localhost/blog_server/ws/auth</namespace>
+  <sessionMaxAge>20</sessionMaxAge>
+  <operations uuid="ccb607dc-0309-439a-8ca9-f507918e94aa">
+    <name>Авторизовать</name>
+    <xdtoReturningValueType>
+      <name>boolean</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>Авторизовать</procedureName>
+    <parameters uuid="c9a6f9d2-5e68-4cc9-b0d5-1468d06a8702">
+      <name>Логин</name>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="a8425b9b-3e32-43bc-b86e-129dd7fdbe79">
+      <name>ХешПароля</name>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+  <operations uuid="02c6a27c-280e-4228-b5b8-0b2ef91eeb1f">
+    <name>Зарегистрировать</name>
+    <xdtoReturningValueType>
+      <name>boolean</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>Зарегистрировать</procedureName>
+    <parameters uuid="5df832d5-25d0-4ac3-8f69-4156761b8e33">
+      <name>Логин</name>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+    <parameters uuid="088cfbe8-9802-4665-9d2f-13a78eb14bc3">
+      <name>ХешПароля</name>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+  <operations uuid="7b66cc98-3325-43e5-aed3-e3dd0697cb0c">
+    <name>ЭтоАдминистратор</name>
+    <xdtoReturningValueType>
+      <name>boolean</name>
+      <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+    </xdtoReturningValueType>
+    <procedureName>ЭтоАдминистратор</procedureName>
+    <parameters uuid="1fd461d2-056e-4980-a923-c489e5218aff">
+      <name>Логин</name>
+      <xdtoValueType>
+        <name>string</name>
+        <nsUri>http://www.w3.org/2001/XMLSchema</nsUri>
+      </xdtoValueType>
+    </parameters>
+  </operations>
+</mdclass:WebService>

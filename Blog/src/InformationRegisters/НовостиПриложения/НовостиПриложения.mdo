@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6661d00e-049a-4b89-9916-fc26b66b8d58">
+  <producedTypes>
+    <selectionType typeId="04c562e8-7680-4378-a7e3-82e07060e6c6" valueTypeId="458b3fdf-5e56-4100-842c-aa4760418db1"/>
+    <listType typeId="c37e23ff-99fa-4e00-9f58-8358e9e4864c" valueTypeId="8a0cd226-c138-4e3c-ab1e-30fa657b7a7f"/>
+    <managerType typeId="28c604ea-b9ea-4f32-88e1-593cc1ded0db" valueTypeId="7e4f3bbe-26f6-4b91-a7fd-1f6c9faf755c"/>
+    <recordSetType typeId="d931a7a7-0a33-4ff7-b85a-dddc0450c5e9" valueTypeId="45cf9ba8-688b-4e99-90e7-00e47966e32b"/>
+    <recordKeyType typeId="3c2586aa-ac8c-4ab3-9e2f-7a795ef26175" valueTypeId="1ed17e16-9014-4271-87a8-468deb8d2434"/>
+    <recordType typeId="7f052826-38b5-45a8-84fc-3bb180a50c06" valueTypeId="bbac83da-0a6c-4cc0-aa2e-9d6642571b58"/>
+    <recordManagerType typeId="16d5fc61-2e89-4c85-b5ae-023a54890025" valueTypeId="310ae001-db3c-49ac-a80c-81c109ee34f0"/>
+  </producedTypes>
+  <name>НовостиПриложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Новости приложения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.НовостиПриложения.Form.ФормаСписка</defaultListForm>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Новость</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Новости приложения</value>
+  </listPresentation>
+  <resources uuid="8db4c251-7f73-4b15-b928-dfec4f72beb8">
+    <name>ВидНовости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид новости</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыНовостей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="dec3c7cc-60b3-4cc3-83aa-5f4b994f8d06">
+    <name>Заголовок</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e48260c0-c7cc-42e0-a100-29e2bd97302d">
+    <name>ТекстНовости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст новости</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <forms uuid="11122c86-b73a-4b0a-99bb-5c5eaf971ca7">
+    <name>ФормаСписка</name>
+  </forms>
+</mdclass:InformationRegister>

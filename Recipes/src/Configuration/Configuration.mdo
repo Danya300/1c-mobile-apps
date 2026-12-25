@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="23529358-dd3e-4a47-9f9b-f79ed5d245e2">
+  <name>Recipes</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мои рецепты</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="0a9e9a4f-7455-42e0-aa2b-63027068484d"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="12ab6740-b5f7-4ded-b3b9-8fe319a4ec61"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="5ad6e750-6544-41e7-a8e1-a780dfd073bb"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="a63b26e4-05eb-4460-9ab0-2ca6e09fb3c0"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="da7757fa-c9b3-4172-b622-9dad6dea37c6"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="cf8ea2c5-ddcb-493d-81b8-1504feb54cb5"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="16b96cb7-e1b3-4d64-ba66-6bca4602135f"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.Интерфейс_ПК</defaultRoles>
+  <defaultRoles>Role.Интерфейс_МУ</defaultRoles>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Russian</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="98dcbab9-ea54-49b8-8a6a-484f8d1b27b1">
+    <name>Russian</name>
+    <synonym>
+      <key>ru</key>
+      <value>Russian</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <roles>Role.Интерфейс_ПК</roles>
+  <roles>Role.Интерфейс_МУ</roles>
+  <commonModules>CommonModule.РаботаПриложенияВызовСервера</commonModules>
+  <constants>Constant.КаталогКартинокРецептов</constants>
+  <catalogs>Catalog.МоиРецепты</catalogs>
+</mdclass:Configuration>

@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8a899bf-74b9-4875-b23f-fb4b98f2588a">
+  <producedTypes>
+    <objectType typeId="243544ed-10e4-45f4-b49e-663b0169963b" valueTypeId="f62b3dba-a1f6-441c-bacd-cc039a433fba"/>
+    <refType typeId="4c4d3a45-53ae-49f7-8c0d-7b5662c588ea" valueTypeId="784ffc17-e6b0-4bab-a21c-6b8a716a15f2"/>
+    <selectionType typeId="1ab027be-335c-42fc-98a1-e6e6d546aa2d" valueTypeId="2235c1bf-5118-4d12-a18a-839fb09dfd50"/>
+    <listType typeId="c71c317c-b734-4567-a647-e9e3c6174878" valueTypeId="31e0c374-ef73-46ed-ab1a-09ebac47e26f"/>
+    <managerType typeId="7212bec0-0f68-4b30-98ba-0bd1a56b3ff3" valueTypeId="219a578f-d473-4478-8497-47325fd2734c"/>
+  </producedTypes>
+  <name>МоиДрузья</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мои друзья</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.МоиДрузья.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.МоиДрузья.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>4</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.МоиДрузья.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.МоиДрузья.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="fd05bf0e-b6c3-49c3-ada4-edda79005e04">
+    <name>Фамилия</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9a5680d5-6a56-41ad-a665-67c6568b4271">
+    <name>Имя</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1482f6bf-da09-4288-8c4e-af4142577b12">
+    <name>Отчество</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="34d4c66f-9b30-481e-9358-49b140c9a33c">
+    <name>ДеньРождения</name>
+    <synonym>
+      <key>ru</key>
+      <value>День рождения</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="959c96b3-af19-4be0-bd46-2d02318a95a2">
+    <name>ЛокальныйКлючКонтакта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Локальный ключ контакта</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="d48df66e-5843-41d4-be7b-91b2474fbb7c">
+    <producedTypes>
+      <objectType typeId="a6e5f607-9cd8-41b2-bd07-dd83d263dca4" valueTypeId="02ef12a4-d7ee-45e5-85da-7b17fc658381"/>
+      <rowType typeId="5a540ebd-f3b9-4fe4-8eea-456bda224fe6" valueTypeId="fb5e1d34-9421-4c99-854d-fb5e1fd9704d"/>
+    </producedTypes>
+    <name>НомераТелефонов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номера телефонов</value>
+    </synonym>
+    <attributes uuid="ce207102-ebca-4d9e-b1da-794c521a8673">
+      <name>Номер</name>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="4c4842b6-7b88-457d-bd92-66f40363b40e">
+    <producedTypes>
+      <objectType typeId="e60f339e-7408-4e43-b6a5-f88f36e66a6e" valueTypeId="c60f2c10-d2eb-43b5-a11b-ca89d95cea0a"/>
+      <rowType typeId="7a9fd2e0-3ee4-49c7-a442-98cb3065bc47" valueTypeId="c2dcdfd6-1339-46c7-88b6-b78a33d397d8"/>
+    </producedTypes>
+    <name>АдресаЭлектроннойПочты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адреса электронной почты</value>
+    </synonym>
+    <attributes uuid="b6814cff-ab7a-4a55-89b7-dfe9a52bf865">
+      <name>Адрес</name>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="bee36cc8-f1d4-4617-9d94-9756eda143e0">
+    <producedTypes>
+      <objectType typeId="d0285b32-e775-4161-90f1-1cbdbf61a8a1" valueTypeId="5fb1098b-d8be-4863-b351-1f95b09e63e1"/>
+      <rowType typeId="447b37c3-277b-4a6d-ab57-e9513c18dfd6" valueTypeId="c46391a8-82fe-4c36-ad22-9ce081bd9215"/>
+    </producedTypes>
+    <name>Пожелания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пожелания</value>
+    </synonym>
+    <attributes uuid="db3609d3-4ee3-4264-a78b-6fd5398383b5">
+      <name>ЖелаемыйПодарок</name>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2a282757-6124-44ff-9fd3-3d46b05b221a">
+      <name>Подарен</name>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="b31d1d5e-81a9-436c-9857-0b7f37036eae">
+    <name>ФормаСписка</name>
+  </forms>
+  <forms uuid="d2583a21-924b-4119-8843-0b350c37799d">
+    <name>ФормаЭлемента</name>
+  </forms>
+</mdclass:Catalog>

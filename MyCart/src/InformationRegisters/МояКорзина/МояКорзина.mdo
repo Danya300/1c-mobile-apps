@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b2809347-2134-4ac2-b087-5a60c323739e">
+  <producedTypes>
+    <selectionType typeId="189becfe-ca75-4197-be14-2ec3d38c4137" valueTypeId="54f33a3c-0e17-4251-8991-c2f40b9a4487"/>
+    <listType typeId="34c94733-7131-4b65-9861-d8f1509ed37b" valueTypeId="d19b4fc6-e146-4177-af36-e9341681177b"/>
+    <managerType typeId="67b75b68-fa3a-4150-82ec-44d5bc23954d" valueTypeId="2c768a86-4550-48b9-b47d-e3dba99f8954"/>
+    <recordSetType typeId="c6cc4af4-861e-4ddf-b4ad-92a4e55bff7b" valueTypeId="04d9c15b-0c40-41a7-acb2-5fb8e5fe689f"/>
+    <recordKeyType typeId="94f0548f-d26e-4bf3-9823-7a0612419660" valueTypeId="dd029bb8-4aef-4d79-8d4b-479ddef42d45"/>
+    <recordType typeId="76cde06e-7a28-4ee7-b9ee-4e9be3017bf4" valueTypeId="835df97f-7b67-4451-996c-ec8b3561fca3"/>
+    <recordManagerType typeId="9531f427-1d84-4bc8-a84c-56f8b8774773" valueTypeId="a5c0cc43-3f79-41d5-840d-3fbbef3518a7"/>
+  </producedTypes>
+  <name>МояКорзина</name>
+  <synonym>
+    <key>ru</key>
+    <value>Моя корзина</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.МояКорзина.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.МояКорзина.Form.ФормаСписка_МУ</defaultListForm>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Позиция корзины</value>
+  </recordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Моя корзина</value>
+  </listPresentation>
+  <resources uuid="f21316d0-c030-41d4-915a-5e5e07ef3c3f">
+    <name>Количество</name>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="659c5d2c-e8b7-4b27-825b-1fd8a53c62d1">
+    <name>Взял</name>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="dbbe6846-05c1-4b95-a349-a13b80425dc6">
+    <name>Товар</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товар</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="dcb0114f-a119-4093-b4c6-e1e7c0146d89">
+    <name>ФормаСписка_МУ</name>
+  </forms>
+  <forms uuid="04f434f2-6194-4ad5-8914-36831ec973d4">
+    <name>ФормаСписка_ПК</name>
+  </forms>
+  <forms uuid="6b3065f7-1278-417d-b45f-3c12abc8bbb0">
+    <name>ФормаЗаписи</name>
+  </forms>
+</mdclass:InformationRegister>

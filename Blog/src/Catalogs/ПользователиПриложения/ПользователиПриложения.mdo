@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7236bff8-dab3-4a8f-83fe-f0b1d66a0dc0">
+  <producedTypes>
+    <objectType typeId="89a501c0-d7a5-45bf-b919-80ba3e49ffef" valueTypeId="1d3dbb5b-0f79-4191-b99e-5450d162e504"/>
+    <refType typeId="dfc33ce6-2d5e-47b7-8a37-90f6fb8d85aa" valueTypeId="ac77e4a0-77a6-4800-8cbd-dbe323d691ce"/>
+    <selectionType typeId="54e1d208-5bd4-40be-b74d-c73d963f45b4" valueTypeId="8a9aff06-dbf8-40bb-b180-189eee6c38fb"/>
+    <listType typeId="3141bc31-9e8c-4716-8c44-572f857033b8" valueTypeId="677c2e8e-940e-458c-8d36-c97441299c3f"/>
+    <managerType typeId="ef115f55-61e3-4d5a-b924-b82c57256530" valueTypeId="635463d3-c328-481d-b692-7efd22b41ec7"/>
+  </producedTypes>
+  <name>ПользователиПриложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи приложения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ПользователиПриложения.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ПользователиПриложения.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.ПользователиПриложения.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ПользователиПриложения.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="2d470894-4912-44f2-ab7a-467a4ba007f0">
+    <name>ХешПароля</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш пароля</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>40</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="35aab766-95d7-4e57-bce8-bba9360e79fb">
+    <name>ЭтоАдминистратор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Это администратор</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="cb5db77e-2352-4026-8286-70a449bf4220">
+    <name>ФормаСписка</name>
+  </forms>
+  <forms uuid="33b627ba-fba5-45d1-866e-04e991a9910e">
+    <name>ФормаЭлемента</name>
+  </forms>
+</mdclass:Catalog>

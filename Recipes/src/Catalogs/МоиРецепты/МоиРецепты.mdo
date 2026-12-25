@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="851cce59-5b40-47b2-8c77-53d9fef2385e">
+  <producedTypes>
+    <objectType typeId="92383f90-3c58-411d-b6ef-ab684d98e231" valueTypeId="a6f9f22d-8cb8-4318-bab3-8c4fa14fe7e6"/>
+    <refType typeId="252d5e79-f3ee-419c-868a-21755471a021" valueTypeId="f24f40ba-1814-4ee7-85fa-51c8bccb5679"/>
+    <selectionType typeId="10fa9542-34c3-41f3-9d87-6b8e8b8b4f83" valueTypeId="d1c411e8-2cbc-44e3-a61f-f62743f43143"/>
+    <listType typeId="d797f832-85ce-4141-956d-3645abda7226" valueTypeId="8ca09244-c192-4bce-a847-65d4fca7dc89"/>
+    <managerType typeId="8be4df42-8beb-4b6a-bda9-07306fc41b1d" valueTypeId="7933920a-2ea2-40bb-8c27-99063ad2d04c"/>
+  </producedTypes>
+  <name>МоиРецепты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мои рецепты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.МоиРецепты.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.МоиРецепты.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.МоиРецепты.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.МоиРецепты.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="a825d42e-5848-459b-aa82-7012937dcd59">
+    <name>Описание</name>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="c8a41603-8881-4ca1-a959-22f45c854998">
+    <producedTypes>
+      <objectType typeId="d5ea0444-9088-41b6-96b6-c7c68a2459fd" valueTypeId="9e1cb26f-247c-4486-a9a6-ab3d304f52f3"/>
+      <rowType typeId="aa438750-6626-4743-a965-5e045b257dc0" valueTypeId="ac705e04-dd4b-4360-a355-5b12d8a29f8a"/>
+    </producedTypes>
+    <name>Ингредиенты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ингредиенты</value>
+    </synonym>
+    <attributes uuid="96945d16-6bde-4dd7-a99f-1de1d8a420d0">
+      <name>Название</name>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b8facb7d-e822-41a8-85e2-433cda6b3491">
+      <name>Количество</name>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="7b850453-8022-4209-85d7-1d380472b15c">
+      <name>ЕдиницаИзмерения</name>
+      <synonym>
+        <key>ru</key>
+        <value>Ед. изм.</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="30c126c5-d948-4f8c-b101-e9ae4fcbd859">
+    <name>ФормаСписка</name>
+  </forms>
+  <forms uuid="1189a88e-5e85-412a-aed2-a749b3e171fb">
+    <name>ФормаЭлемента</name>
+  </forms>
+</mdclass:Catalog>

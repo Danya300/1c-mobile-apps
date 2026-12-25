@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dad6b294-3e13-41a8-b440-11d31220285c">
+  <name>Интерфейс_П</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интерфейс &quot;Пользователь&quot;</value>
+  </synonym>
+</mdclass:Role>

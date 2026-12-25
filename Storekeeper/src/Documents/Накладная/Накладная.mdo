@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e36db54-be5b-488a-9e07-9bad2d9877a9">
+  <producedTypes>
+    <objectType typeId="b676e22e-f89a-4601-bc24-1f76d276e002" valueTypeId="480298f5-f34e-46af-9201-a407ac0d0318"/>
+    <refType typeId="44c7571f-96da-463a-91ac-f278835b84cf" valueTypeId="0e0f5220-fcd8-4015-b649-b14b103b343c"/>
+    <selectionType typeId="4e41b106-04b4-42b5-a870-e0be7b70bf37" valueTypeId="736b4ec8-c191-4c2f-83fa-b87e31f69500"/>
+    <listType typeId="f3ee354f-3f92-489f-9194-a97d752b91ca" valueTypeId="523d4fb7-4ea0-44c6-9f1a-d2910baaf012"/>
+    <managerType typeId="f578591e-0241-40aa-9292-db302b99b817" valueTypeId="e09c0412-a3d6-49ae-b401-544fb6ce63db"/>
+  </producedTypes>
+  <name>Накладная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Накладная</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Накладная.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.Накладная.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.Накладная.Form.ФормаСписка</defaultListForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="d7fa8175-a668-4b24-b041-10596f754093">
+    <name>ФайлНакладной</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл накладной</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="9ed500f5-628b-4ad1-bf44-d579f8f6fc8a">
+    <name>ФормаСписка</name>
+  </forms>
+  <forms uuid="cac98230-9496-4998-b083-c12787bbabf2">
+    <name>ФормаДокумента</name>
+  </forms>
+</mdclass:Document>

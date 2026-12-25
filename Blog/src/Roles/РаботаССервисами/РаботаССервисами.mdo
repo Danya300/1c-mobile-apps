@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d9ca31d6-029f-4549-a4d1-667866563ef0">
+  <name>РаботаССервисами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с сервисами</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b73ed17-1434-4682-9011-66f62ab3ea89">
+  <name>MyCart</name>
+  <synonym>
+    <key>ru</key>
+    <value>Моя корзина</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="02dde192-ec0c-4dc6-8964-ec1454911880"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="21f6626f-aa02-4805-af5a-4a55e573bd3b"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="c5b09439-b2ae-497e-88b5-f7e187b05620"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="305c2c08-abed-47f2-b53b-5afa36ca121c"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="f3ab3bf7-c718-49d7-ac14-793fd69f5201"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="4cbe605c-a912-4b28-bd69-9d9a8e2e76db"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="8cce39fc-085a-4105-912c-1cd24231ab72"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.Интерфейс_ПК</defaultRoles>
+  <defaultRoles>Role.Интерфейс_МУ</defaultRoles>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Russian</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="574f493d-acec-49d9-aba5-2b77cbd4481b">
+    <name>Russian</name>
+    <synonym>
+      <key>ru</key>
+      <value>Russian</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <roles>Role.Интерфейс_ПК</roles>
+  <roles>Role.Интерфейс_МУ</roles>
+  <commonModules>CommonModule.Интерфейс</commonModules>
+  <informationRegisters>InformationRegister.МояКорзина</informationRegisters>
+</mdclass:Configuration>

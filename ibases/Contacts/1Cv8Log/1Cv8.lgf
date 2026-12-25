@@ -1,0 +1,16 @@
+﻿1CV8LOG(ver 2.0)
+468c2406-9b04-427d-84fe-ea0e2e80b939
+
+{1,071523a4-516f-4fce-ba4b-0d11ab7a1893,"",1},
+{2,"Home-PC",1},
+{3,"Designer",1},
+{4,"_$Session$_.Authentication",1},
+{13,1,1},
+{4,"_$Session$_.Start",2},
+{4,"_$Session$_.Finish",3},
+{4,"_$InfoBase$_.DBConfigUpdateStart",4},
+{4,"_$InfoBase$_.ExclusiveModeChange",5},
+{4,"_$InfoBase$_.PredefinedDataUpdate",6},
+{5,b8a899bf-74b9-4875-b23f-fb4b98f2588a,"",1},
+{4,"_$InfoBase$_.DBConfigUpdate",7},
+{4,"_$Access$_.Access",8}
